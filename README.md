@@ -20,7 +20,7 @@ One IPS patch works on both:
 | ROM | CRC32 before | CRC32 after |
 |---|---|---|
 | The Legend of Zelda - A Link to the Past (USA), headerless | 777AAC2F | 83644A9D |
-| The same ROM with Native Fixes and Translation Improvement by [Rodimus Primal](https://www.romhacking.net/community/2564/) v1.1 | 61F6ABFB | 95E84D49 |
+| The same ROM with [Native Fixes and Translation Improvement](https://retrogametalk.com/repo/snes-rom/the-legend-of-zelda-a-link-to-the-past-native-fixes/) v1.1 by [Rodimus Primal](https://www.romhacking.net/community/2564/) | 61F6ABFB | 95E84D49 |
 
 For Native Fixes, apply Native Fixes first, then this patch. Headered ROMs (1,049,088 bytes) need the 512-byte header removed first. Use any IPS patcher (Floating IPS, Lunar IPS, ROM Patcher JS).
 
@@ -50,6 +50,6 @@ The tools are Python 3 with Pillow. They need data dumped from your own ROM; non
 
 ## Credits
 
-- [Rodimus Primal](https://www.romhacking.net/community/2564/), for Native Fixes and Translation Improvement
+- [Rodimus Primal](https://www.romhacking.net/community/2564/), for [Native Fixes and Translation Improvement](https://retrogametalk.com/repo/snes-rom/the-legend-of-zelda-a-link-to-the-past-native-fixes/), which inspired this patch
 - theNightStar, whose review of it pointed out that restoring the original terminology should include the original subtitle
 - Title screen restoration: RetchERez
