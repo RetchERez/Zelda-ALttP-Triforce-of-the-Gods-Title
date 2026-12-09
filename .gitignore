@@ -1,0 +1,5 @@
+work/
+*.sfc
+*.smc
+*.zip
+__pycache__/
