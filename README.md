@@ -1,6 +1,6 @@
 # The Legend of Zelda: Triforce of the Gods - Title Screen Restoration
 
-![Title screen](images/title_screen.png)
+![Before and after](images/before_after.png)
 
 Restores the original Japanese subtitle to the title screen of *The Legend of Zelda: A Link to the Past* (SNES). "A LINK TO THE PAST" under the ZELDA logo becomes "TRIFORCE OF THE GODS", from the Japanese title *Zelda no Densetsu: Kamigami no Triforce*. Only the title screen changes; the script, graphics and gameplay are untouched.
 
