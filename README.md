@@ -50,6 +50,6 @@ The tools are Python 3 with Pillow. They need data dumped from your own ROM; non
 
 ## Credits
 
-- Rodimus Primal, for Native Fixes and Translation Improvement by [Rodimus Primal](https://www.romhacking.net/community/2564/)
+- [Rodimus Primal](https://www.romhacking.net/community/2564/), for Native Fixes and Translation Improvement
 - theNightStar, whose review of it pointed out that restoring the original terminology should include the original subtitle
 - Title screen restoration: RetchERez
