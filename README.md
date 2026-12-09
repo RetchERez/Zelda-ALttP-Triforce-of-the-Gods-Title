@@ -50,6 +50,6 @@ The tools are Python 3 with Pillow. They need data dumped from your own ROM; non
 
 ## Credits
 
-- [Rodimus Primal](https://www.romhacking.net/community/2564/), for [Native Fixes and Translation Improvement](https://retrogametalk.com/repo/snes-rom/the-legend-of-zelda-a-link-to-the-past-native-fixes/), which inspired this patch
+- [Rodimus Primal](https://www.romhacking.net/community/2564/), for [Native Fixes and Translation Improvement](https://retrogametalk.com/repo/snes-rom/the-legend-of-zelda-a-link-to-the-past-native-fixes/), which inspired this patch (also on [RHDN](https://www.romhacking.net/hacks/9255/))
 - theNightStar, whose review of it pointed out that restoring the original terminology should include the original subtitle
 - Title screen restoration: RetchERez
